@@ -1,0 +1,72 @@
+2026-12-31T00:09:25.719+05:30  INFO 79004 --- [RBAC] [restartedMain] dev.nikhil.rbac.RbacApplication          : Starting RbacApplication using Java 23.0.2 with PID 79004 (/Users/sw/Downloads/RBAC/target/classes started by sw in /Users/sw/Downloads/RBAC)
+2026-12-31T00:09:25.720+05:30  INFO 79004 --- [RBAC] [restartedMain] dev.nikhil.rbac.RbacApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-12-31T00:09:25.747+05:30  INFO 79004 --- [RBAC] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-31T00:09:25.747+05:30  INFO 79004 --- [RBAC] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-31T00:09:26.044+05:30  INFO 79004 --- [RBAC] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-31T00:09:26.067+05:30  INFO 79004 --- [RBAC] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 4 JPA repository interfaces.
+2026-12-31T00:09:26.309+05:30  INFO 79004 --- [RBAC] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8082 (http)
+2026-12-31T00:09:26.318+05:30  INFO 79004 --- [RBAC] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-31T00:09:26.318+05:30  INFO 79004 --- [RBAC] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-31T00:09:26.331+05:30  INFO 79004 --- [RBAC] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 584 ms
+2026-12-31T00:09:26.407+05:30  INFO 79004 --- [RBAC] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-31T00:09:26.435+05:30  INFO 79004 --- [RBAC] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.18.Final
+2026-12-31T00:09:26.640+05:30  INFO 79004 --- [RBAC] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-31T00:09:26.654+05:30  INFO 79004 --- [RBAC] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-31T00:09:26.871+05:30  INFO 79004 --- [RBAC] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@ce14011
+2026-12-31T00:09:26.872+05:30  INFO 79004 --- [RBAC] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-31T00:09:26.911+05:30  INFO 79004 --- [RBAC] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/temp?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.5
+	Default catalog/schema: temp/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-31T00:09:27.357+05:30  INFO 79004 --- [RBAC] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-31T00:09:27.412+05:30  INFO 79004 --- [RBAC] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-31T00:09:27.455+05:30  INFO 79004 --- [RBAC] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-31T00:09:27.561+05:30  WARN 79004 --- [RBAC] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-31T00:09:27.625+05:30  INFO 79004 --- [RBAC] [restartedMain] itializeUserDetailsBeanManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailService
+2026-12-31T00:09:27.851+05:30  INFO 79004 --- [RBAC] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8082 (http) with context path '/'
+2026-12-31T00:09:28.173+05:30  INFO 79004 --- [RBAC] [restartedMain] dev.nikhil.rbac.RbacApplication          : Started RbacApplication in 2.676 seconds (process running for 3.021)
+2026-12-31T00:09:32.029+05:30  INFO 79004 --- [RBAC] [http-nio-8082-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-31T00:09:32.029+05:30  INFO 79004 --- [RBAC] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-31T00:09:32.033+05:30  INFO 79004 --- [RBAC] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-12-31T00:09:32.039+05:30  INFO 79004 --- [RBAC] [http-nio-8082-exec-2] dev.nikhil.rbac.filter.LoggingFilter     : Request URI: /hello, HTTP Method: GET
+2026-12-31T00:09:32.282+05:30  INFO 79004 --- [RBAC] [http-nio-8082-exec-2] dev.nikhil.rbac.filter.LoggingFilter     : Completed GET /hello in 242 ms (status 200)
+2026-12-31T00:09:59.952+05:30  INFO 79004 --- [RBAC] [http-nio-8082-exec-5] dev.nikhil.rbac.filter.LoggingFilter     : Request URI: /hello, HTTP Method: GET
+2026-12-31T00:10:00.164+05:30  INFO 79004 --- [RBAC] [http-nio-8082-exec-5] dev.nikhil.rbac.filter.LoggingFilter     : Completed GET /hello in 212 ms (status 200)
+2026-12-31T01:06:22.372+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=54s917ms).
+2026-12-31T01:22:17.331+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s976ms).
+2026-12-31T01:38:12.248+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s917ms).
+2026-12-31T01:54:07.140+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s892ms).
+2026-12-31T02:10:02.069+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s928ms).
+2026-12-31T02:25:56.986+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s918ms).
+2026-12-31T02:41:51.884+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s898ms).
+2026-12-31T02:57:46.790+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s906ms).
+2026-12-31T03:06:44.119+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m57s328ms).
+2026-12-31T03:22:39.036+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s918ms).
+2026-12-31T03:39:28.744+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m19s708ms).
+2026-12-31T03:56:19.464+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m50s720ms).
+2026-12-31T04:12:19.890+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m426ms).
+2026-12-31T04:28:14.823+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s933ms).
+2026-12-31T04:44:09.746+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s922ms).
+2026-12-31T05:00:12.068+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m2s322ms).
+2026-12-31T05:16:36.981+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s908ms).
+2026-12-31T05:32:31.880+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s899ms).
+2026-12-31T05:48:56.822+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s936ms).
+2026-12-31T06:04:51.746+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s923ms).
+2026-12-31T06:22:06.512+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m44s755ms).
+2026-12-31T06:38:01.431+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s920ms).
+2026-12-31T06:54:26.339+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s911ms).
+2026-12-31T07:01:31.387+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m5s48ms).
+2026-12-31T07:17:56.322+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s921ms).
+2026-12-31T07:33:51.250+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s928ms).
+2026-12-31T07:49:46.152+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s902ms).
+2026-12-31T08:06:14.536+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m58s359ms).
+2026-12-31T08:22:09.443+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s911ms).
+2026-12-31T08:34:32.706+05:30  WARN 79004 --- [RBAC] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m53s245ms).
